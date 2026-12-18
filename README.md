@@ -4,9 +4,9 @@ Project of the Programming for Data Scientists Assignment
 
 # Choosing the data and question for the problems
 
-# Choosing the data:-
+# Data:-
 I am using CSV File provided in labs as penguins.csv. I will be using the same file for this project
-# Questions Selected:-  
+# Questions:-  
 1)Do male penguins weigh more than female penguins, and by how much?
 
 2)Which of the three species has the most variable body mass?
