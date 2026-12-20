@@ -13,12 +13,12 @@ percent difference-->p_d
 #1) Identifying the Mean 
 def m_o_l(values):
   if len(values)==0:
-    return none
+    return None
   return sum(values)/len(values)
 
 #2) Mass difference b/w penguins based on sex
 def m_d(m_m,f_m):
-  return m_m - f_m
+  return m_m-f_m
 
 #3) Percentage mass difference b/w penguins
 def p_d(m_m,f_m):
