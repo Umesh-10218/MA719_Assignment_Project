@@ -5,7 +5,7 @@ We are using Python and pandas which includes my own functions and pytest tests
 ## Choosing the question & data for the problems
 ## Questions:-  
 1)Do male penguins weigh more than female penguins, and by how much?
-**We have choosen this first question for the project **
+# We have choosen this first question for the project
 
 2)Which of the three species has the most variable body mass?
 
