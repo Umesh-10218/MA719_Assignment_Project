@@ -3,7 +3,7 @@ A small Project of a data analysis to answer one question about a penguin datase
 We are using Python and pandas which includes my own functions and pytest tests 
 
 # Choosing the question & data for the problems
-## Questions:-  
+# Questions:-  
 1)Do male penguins weigh more than female penguins, and by how much?
 ## We have choosen this first question for the project
 
