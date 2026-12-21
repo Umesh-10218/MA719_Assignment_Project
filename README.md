@@ -28,7 +28,9 @@ It contains 7 columns as listed below :-.
 1)Penguin_analysis.ipynb --> Loading & checking the data using this file. Fetch some required data & display the results in the bar chart.
 2)penguin_functions.py--> Contains the functions each with a docstrings explaining what the function does & used in the notebook.
 3)penguin_data_testing.py--> Contains the test in which we use the funtions & verifying the tests present in the file.
+
 4)penguins.csv--> File with the data of penguins. 
+
 5)README.md-->It is the readmefile with all information what we have done in this project.
 
 
