@@ -15,14 +15,21 @@ We are using Python and pandas which includes my own functions and pytest tests
 # Data:-
 I am using CSV File provided in labs as penguins.csv. I will be using the same file for this project.
 It has data of penguins with 140 rows & 7 columns .
-It contains 7 columns species ,island ,bill_length_mm ,flip_length_mm ,body_mass_g ,sex ,year
+It contains 7 columns as listed below :-.
+1)species. 
+2)island.
+3)bill_length_mm.
+4)flip_length_mm.
+5)body_mass_g.
+6)sex.
+7)year.
 
 # Files :-
 1)Penguin_analysis.ipynb --> Loading & checking the data using this file. Fetch some required data & display the results in the bar chart.
 2)penguin_functions.py--> Contains the functions each with a docstrings explaining what the function does & used in the notebook.
-3)penguin_data_testing.py--> Contains the test in which we use the funtions & verifying the tests present in the file
-4)penguins.csv--> File with the data of penguins 
-5)README.md-->It is the readmefile with all information what we have done in this project
+3)penguin_data_testing.py--> Contains the test in which we use the funtions & verifying the tests present in the file.
+4)penguins.csv--> File with the data of penguins. 
+5)README.md-->It is the readmefile with all information what we have done in this project.
 
 
 # Main Finding:-
